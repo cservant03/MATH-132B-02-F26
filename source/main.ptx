@@ -42,11 +42,18 @@
 
     <chapter>
       <title>Numerical Data</title>
+
       <xi:include href="./notes/describing-numerical-data.ptx"/>
       <xi:include href="./notes/t-and-f-distributions.ptx"/>
       <xi:include href="./notes/one-sample-t-inference.ptx"/>
       <xi:include href="./notes/two-sample-t-tests.ptx"/>
       <xi:include href="./notes/one-way-anova.ptx"/>
+    </chapter>
+
+    <chapter>
+      <title>Linear Regression</title>
+      
+      <xi:include href="./notes/describing-two-variables.ptx"/>
     </chapter>
 
     <chapter>

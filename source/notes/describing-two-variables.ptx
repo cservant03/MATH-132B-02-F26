@@ -1,0 +1,293 @@
+<?xml version='1.0' encoding='UTF-8'?>
+
+<section>
+    <title>Describing Two Variables</title>
+        
+    <definition xml:id="dtv-def-scatter">
+        <title>Scatter Plots</title>
+                    
+        <statement>
+            <p>
+                
+            </p>
+        </statement>
+    </definition>
+
+    <program language = "r">
+        plot(x, y,
+                main = "Scatterplot Title",    # Main title
+                xlab = "Explanatory Variable", # x-axis label
+                ylab = "Response Variable",    # y-axis label
+                xlim = c(0, 100),              # x-axis limits
+                ylim = c(0, 100),              # y-axis limits
+                pch = 21,                      # Symbol shape 1 - 25
+                col = "blue",                  # Symbol color
+                cex = 1.5)                     # Symbol size
+    </program>
+
+    <definition xml:id="dtv-def-cor">
+        <title>Correlation</title>
+                    
+        <statement>
+            <p>
+                
+            </p>
+        </statement>
+    </definition>
+
+    <identity xml:id="dtv-form-cor">
+        <title>Correlation Formula</title>
+                    
+        <statement>
+            <p>
+                <md>
+                    r = \frac{n \left( \sum xy \right) - \left( \sum x \right) \left( \sum y \right)}{\sqrt{n \left( \sum x^{2} \right) - \left( \sum x \right)^{2}} \cdot \sqrt{n \left( \sum y^{2} \right) - \left( \sum y \right)^{2}}}
+                </md>
+            </p>
+        </statement>
+    </identity>
+
+    <program language = "r">
+        cor(x, y,
+            use = "complete.obs") # Handling missing values, optional if no missing values
+    </program>
+
+    <definition xml:id="dtv-def-best-line">
+        <title>Line of Best Fit</title>
+                    
+        <statement>
+            <p>
+                
+            </p>
+        </statement>
+    </definition>
+
+    <identity xml:id="dtv-form-coef">
+        <title>Line of Best Fit Coefficients</title>
+                    
+        <statement>
+            <p>
+                <md>
+                    b_{1} = r \frac{s_{y}}{s_{x}}\quad \quad \quad \quad \quad \quad \quad \quad b_{0} = \bar{y}- b_{1} \bar{x}
+                </md>
+            </p>
+        </statement>
+    </identity>
+
+    <program language = "r">
+        model = lm(y~x)
+        model
+
+        plot(x, y, ...)
+        abline(model,
+                col = "red", # Line color
+                lwd = 2,     # Line width
+                lty = 1)     # Line style 1 - 6
+    </program>
+
+    <example xml:id="dtv-ex-trees">
+        <title>Trees</title>
+
+        <statement>
+            <p>
+                For the following questions, we will be using the <c>trees</c> dataset in R. Use the <c>View()</c> function to view the <c>trees</c> data set. Identify the number of variables and determine what each variable represents. You may use <c>?trees</c> to learn more about the dataset.
+            </p>
+
+            <p>
+                <ol marker="(a)">
+                    <li>
+                        <p>
+                            Create a scatter plot that would be used to predict a tree's timber volume based on its girth. Either sketch what you see in R or export the image to include in these notes later.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Calculate the correlation coefficient between volume and girth.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Calculate the line of best fit to use girth to predict volume. Add the regression line to your scatter plot.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </statement>
+    </example>
+
+    <example xml:id="dtv-ex-transportation">
+        <title>Transportation</title>
+
+        <statement>
+            <p>
+                For the following questions, we will be using the <c>mtcars</c> dataset in R. Use the <c>View()</c> function to view the <c>mtcars</c> dataset. Identify the number of variables and determine what each variable represents. You may use <c>?mtcars</c> to learn more about the dataset.
+            </p>
+
+            <p>
+                <ol marker="(a)">
+                    <li>
+                        <p>
+                            Create a scatter plot that would be used to predict a vehicle's fuel efficiency (miles per gallon) based on its weight. Either sketch what you see in R or export the image to include in these notes later.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Calculate the correlation coefficient between fuel efficiency and weight.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Calculate the line of best fit to use weight to predict fuel efficiency. Add the regression line to your scatter plot.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </statement>
+    </example>
+
+    <example xml:id="dtv-ex-airquality">
+        <title>Air Quality</title>
+
+        <statement>
+            <p>
+                For the following questions, we will be using the <c>airquality</c> dataset in R. Use the <c>View()</c> function to view the <c>airquality</c> dataset. Identify the number of variables and determine what each variable represents. You may use <c>?airquality</c> to learn more about the dataset.
+            </p>
+
+            <p>
+                Note that this dataset contains missing values. Make sure to account for these missing values when performing your calculations.
+            </p>
+
+            <p>
+                <ol marker="(a)">
+                    <li>
+                        <p>
+                            Create a scatter plot that would be used to predict ozone concentration based on wind speed. Either sketch what you see in R or export the image to include in these notes later.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Calculate the correlation coefficient between ozone concentration and wind speed.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Calculate the line of best fit to use wind speed to predict ozone concentration. Add the regression line to your scatter plot.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </statement>
+    </example>
+
+    <example xml:id="dtv-ex-botany">
+        <title>Botany</title>
+
+        <statement>
+            <p>
+                For the following questions, we will be using the <c>iris</c> dataset in R. Use the <c>View()</c> function to view the <c>iris</c> dataset. Identify the number of variables and determine what each variable represents. You may use <c>?iris</c> to learn more about the dataset.
+            </p>
+
+            <p>
+                The dataset contains measurements from three different species of iris flowers. For this example, we will only be using measurements from the virginica species. Use the following code to create a subset of the dataset.
+            </p>
+
+            <program language="r">
+                <input>
+                    flowers = subset(iris, Species == "virginica")
+                </input>
+            </program>
+
+            <p>
+                Use the <c>flowers</c> dataset to answer the following questions.
+            </p>
+
+            <p>
+                <ol marker="(a)">
+                    <li>
+                        <p>
+                            Create a scatter plot that would be used to predict an iris flower's sepal width based on its sepal length. Either sketch what you see in R or export the image to include in these notes later.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Calculate the correlation coefficient between sepal width and sepal length.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Calculate the line of best fit to use sepal length to predict sepal width. Add the regression line to your scatter plot.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </statement>
+    </example>
+
+    <example xml:id="dtv-ex-criminology">
+        <title>Criminology</title>
+
+        <statement>
+            <p>
+                For the following questions, we will be using the <c>USArrests</c> dataset in R. Use the <c>View()</c> function to view the <c>USArrests</c> dataset. Identify the number of variables and determine what each variable represents. You may use <c>?USArrests</c> to learn more about the dataset.
+            </p>
+
+            <p>
+                <ol marker="(a)">
+                    <li>
+                        <p>
+                            Create a scatter plot that would be used to predict a state's murder arrest rate based on the percentage of its population living in urban areas. Either sketch what you see in R or export the image to include in these notes later.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Calculate the correlation coefficient between murder arrest rate and urban population percentage.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Calculate the line of best fit to use urban population percentage to predict murder arrest rate. Add the regression line to your scatter plot.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </statement>
+    </example>
+
+    <example xml:id="dtv-ex-chemistry">
+        <title>Chemistry</title>
+
+        <statement>
+            <p>
+                For the following questions, we will be using the <c>pressure</c> dataset in R. Use the <c>View()</c> function to view the <c>pressure</c> dataset. Identify the number of variables and determine what each variable represents. You may use <c>?pressure</c> to learn more about the dataset.
+            </p>
+
+            <p>
+                <ol marker="(a)">
+                    <li>
+                        <p>
+                            Create a scatter plot that would be used to predict the vapor pressure of mercury based on its temperature. Either sketch what you see in R or export the image to include in these notes later.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Calculate the correlation coefficient between vapor pressure and temperature.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Calculate the line of best fit to use temperature to predict vapor pressure. Add the regression line to your scatter plot.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </statement>
+    </example>
+
+    <assemblage xml:id="dtv-note-cor">
+        <title>Observations about Correlation</title>
+        
+        <p>
+            
+        </p>
+    </assemblage>
+</section>
