@@ -2467,6 +2467,114 @@ var ptx_lunr_docs = [
   "body": " Seedlings: Generate and Interpret Tukey Output   Using the ANOVA model you fitted to the raw seedling heights, run Bonferonni's follow-up test to compare all three pairs of treatment groups. Which pairs show a statistically significant difference in mean seedling height?   "
 },
 {
+  "id": "root-1-2-8-2",
+  "level": "1",
+  "url": "root-1-2-8-2.html",
+  "type": "Section",
+  "number": "",
+  "title": "Describing Two Variables",
+  "body": " Describing Two Variables   Scatter Plots       plot(x, y, main = \"Scatterplot Title\", # Main title xlab = \"Explanatory Variable\", # x-axis label ylab = \"Response Variable\", # y-axis label xlim = c(0, 100), # x-axis limits ylim = c(0, 100), # y-axis limits pch = 21, # Symbol shape 1 - 25 col = \"blue\", # Symbol color cex = 1.5) # Symbol size   Correlation        Correlation Formula        cor(x, y, use = \"complete.obs\") # Handling missing values, optional if no missing values   Line of Best Fit        Line of Best Fit Coefficients        model = lm(y~x) model plot(x, y, ...) abline(model, col = \"red\", # Line color lwd = 2, # Line width lty = 1) # Line style 1 - 6   Trees   For the following questions, we will be using the trees dataset in R. Use the View() function to view the trees data set. Identify the number of variables and determine what each variable represents. You may use ?trees to learn more about the dataset.     Create a scatter plot that would be used to predict a tree's timber volume based on its girth. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between volume and girth.    Calculate the line of best fit to use girth to predict volume. Add the regression line to your scatter plot.        Transportation   For the following questions, we will be using the mtcars dataset in R. Use the View() function to view the mtcars dataset. Identify the number of variables and determine what each variable represents. You may use ?mtcars to learn more about the dataset.     Create a scatter plot that would be used to predict a vehicle's fuel efficiency (miles per gallon) based on its weight. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between fuel efficiency and weight.    Calculate the line of best fit to use weight to predict fuel efficiency. Add the regression line to your scatter plot.        Air Quality   For the following questions, we will be using the airquality dataset in R. Use the View() function to view the airquality dataset. Identify the number of variables and determine what each variable represents. You may use ?airquality to learn more about the dataset.  Note that this dataset contains missing values. Make sure to account for these missing values when performing your calculations.     Create a scatter plot that would be used to predict ozone concentration based on wind speed. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between ozone concentration and wind speed.    Calculate the line of best fit to use wind speed to predict ozone concentration. Add the regression line to your scatter plot.        Botany   For the following questions, we will be using the iris dataset in R. Use the View() function to view the iris dataset. Identify the number of variables and determine what each variable represents. You may use ?iris to learn more about the dataset.  The dataset contains measurements from three different species of iris flowers. For this example, we will only be using measurements from the virginica species. Use the following code to create a subset of the dataset.   flowers = subset(iris, Species == \"virginica\")   Use the flowers dataset to answer the following questions.     Create a scatter plot that would be used to predict an iris flower's sepal width based on its sepal length. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between sepal width and sepal length.    Calculate the line of best fit to use sepal length to predict sepal width. Add the regression line to your scatter plot.        Criminology   For the following questions, we will be using the USArrests dataset in R. Use the View() function to view the USArrests dataset. Identify the number of variables and determine what each variable represents. You may use ?USArrests to learn more about the dataset.     Create a scatter plot that would be used to predict a state's murder arrest rate based on the percentage of its population living in urban areas. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between murder arrest rate and urban population percentage.    Calculate the line of best fit to use urban population percentage to predict murder arrest rate. Add the regression line to your scatter plot.        Chemistry   For the following questions, we will be using the pressure dataset in R. Use the View() function to view the pressure dataset. Identify the number of variables and determine what each variable represents. You may use ?pressure to learn more about the dataset.     Create a scatter plot that would be used to predict the vapor pressure of mercury based on its temperature. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between vapor pressure and temperature.    Calculate the line of best fit to use temperature to predict vapor pressure. Add the regression line to your scatter plot.        Observations about Correlation     "
+},
+{
+  "id": "dtv-def-scatter",
+  "level": "2",
+  "url": "root-1-2-8-2.html#dtv-def-scatter",
+  "type": "Definition",
+  "number": "251",
+  "title": "Scatter Plots.",
+  "body": " Scatter Plots      "
+},
+{
+  "id": "dtv-def-cor",
+  "level": "2",
+  "url": "root-1-2-8-2.html#dtv-def-cor",
+  "type": "Definition",
+  "number": "252",
+  "title": "Correlation.",
+  "body": " Correlation      "
+},
+{
+  "id": "dtv-form-cor",
+  "level": "2",
+  "url": "root-1-2-8-2.html#dtv-form-cor",
+  "type": "Formula",
+  "number": "253",
+  "title": "Correlation Formula.",
+  "body": " Correlation Formula       "
+},
+{
+  "id": "dtv-def-best-line",
+  "level": "2",
+  "url": "root-1-2-8-2.html#dtv-def-best-line",
+  "type": "Definition",
+  "number": "254",
+  "title": "Line of Best Fit.",
+  "body": " Line of Best Fit      "
+},
+{
+  "id": "dtv-form-coef",
+  "level": "2",
+  "url": "root-1-2-8-2.html#dtv-form-coef",
+  "type": "Formula",
+  "number": "255",
+  "title": "Line of Best Fit Coefficients.",
+  "body": " Line of Best Fit Coefficients       "
+},
+{
+  "id": "dtv-ex-trees",
+  "level": "2",
+  "url": "root-1-2-8-2.html#dtv-ex-trees",
+  "type": "Example",
+  "number": "256",
+  "title": "Trees.",
+  "body": " Trees   For the following questions, we will be using the trees dataset in R. Use the View() function to view the trees data set. Identify the number of variables and determine what each variable represents. You may use ?trees to learn more about the dataset.     Create a scatter plot that would be used to predict a tree's timber volume based on its girth. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between volume and girth.    Calculate the line of best fit to use girth to predict volume. Add the regression line to your scatter plot.      "
+},
+{
+  "id": "dtv-ex-transportation",
+  "level": "2",
+  "url": "root-1-2-8-2.html#dtv-ex-transportation",
+  "type": "Example",
+  "number": "257",
+  "title": "Transportation.",
+  "body": " Transportation   For the following questions, we will be using the mtcars dataset in R. Use the View() function to view the mtcars dataset. Identify the number of variables and determine what each variable represents. You may use ?mtcars to learn more about the dataset.     Create a scatter plot that would be used to predict a vehicle's fuel efficiency (miles per gallon) based on its weight. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between fuel efficiency and weight.    Calculate the line of best fit to use weight to predict fuel efficiency. Add the regression line to your scatter plot.      "
+},
+{
+  "id": "dtv-ex-airquality",
+  "level": "2",
+  "url": "root-1-2-8-2.html#dtv-ex-airquality",
+  "type": "Example",
+  "number": "258",
+  "title": "Air Quality.",
+  "body": " Air Quality   For the following questions, we will be using the airquality dataset in R. Use the View() function to view the airquality dataset. Identify the number of variables and determine what each variable represents. You may use ?airquality to learn more about the dataset.  Note that this dataset contains missing values. Make sure to account for these missing values when performing your calculations.     Create a scatter plot that would be used to predict ozone concentration based on wind speed. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between ozone concentration and wind speed.    Calculate the line of best fit to use wind speed to predict ozone concentration. Add the regression line to your scatter plot.      "
+},
+{
+  "id": "dtv-ex-botany",
+  "level": "2",
+  "url": "root-1-2-8-2.html#dtv-ex-botany",
+  "type": "Example",
+  "number": "259",
+  "title": "Botany.",
+  "body": " Botany   For the following questions, we will be using the iris dataset in R. Use the View() function to view the iris dataset. Identify the number of variables and determine what each variable represents. You may use ?iris to learn more about the dataset.  The dataset contains measurements from three different species of iris flowers. For this example, we will only be using measurements from the virginica species. Use the following code to create a subset of the dataset.   flowers = subset(iris, Species == \"virginica\")   Use the flowers dataset to answer the following questions.     Create a scatter plot that would be used to predict an iris flower's sepal width based on its sepal length. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between sepal width and sepal length.    Calculate the line of best fit to use sepal length to predict sepal width. Add the regression line to your scatter plot.      "
+},
+{
+  "id": "dtv-ex-criminology",
+  "level": "2",
+  "url": "root-1-2-8-2.html#dtv-ex-criminology",
+  "type": "Example",
+  "number": "260",
+  "title": "Criminology.",
+  "body": " Criminology   For the following questions, we will be using the USArrests dataset in R. Use the View() function to view the USArrests dataset. Identify the number of variables and determine what each variable represents. You may use ?USArrests to learn more about the dataset.     Create a scatter plot that would be used to predict a state's murder arrest rate based on the percentage of its population living in urban areas. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between murder arrest rate and urban population percentage.    Calculate the line of best fit to use urban population percentage to predict murder arrest rate. Add the regression line to your scatter plot.      "
+},
+{
+  "id": "dtv-ex-chemistry",
+  "level": "2",
+  "url": "root-1-2-8-2.html#dtv-ex-chemistry",
+  "type": "Example",
+  "number": "261",
+  "title": "Chemistry.",
+  "body": " Chemistry   For the following questions, we will be using the pressure dataset in R. Use the View() function to view the pressure dataset. Identify the number of variables and determine what each variable represents. You may use ?pressure to learn more about the dataset.     Create a scatter plot that would be used to predict the vapor pressure of mercury based on its temperature. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between vapor pressure and temperature.    Calculate the line of best fit to use temperature to predict vapor pressure. Add the regression line to your scatter plot.      "
+},
+{
   "id": "subsec-cat-project-rubric",
   "level": "1",
   "url": "subsec-cat-project-rubric.html",
@@ -2530,9 +2638,9 @@ var ptx_lunr_docs = [
   "body": " ICD: Conclusion  End your report with a concise conclusion that brings together the important findings from the entire lab report.  Your conclusion should be no more than one page .   What to Include  Your conclusion should:   return to the research questions that you introduced at the beginning of the lab report,  summarize the major findings from your tables, graphs, and statistical analyses,  explain what those findings mean in the context of the topic being studied, and  explain what conclusions can reasonably be drawn from the data.     Writing the Conclusion  The conclusion should be written as a coherent discussion rather than a list of test statistics and p-values. Numerical results may be mentioned when useful, but the emphasis should be on what you learned from the data.   "
 },
 {
-  "id": "root-1-2-9-2",
+  "id": "root-1-2-10-2",
   "level": "1",
-  "url": "root-1-2-9-2.html",
+  "url": "root-1-2-10-2.html",
   "type": "Section",
   "number": "",
   "title": "Project Rubric",
@@ -2541,9 +2649,9 @@ var ptx_lunr_docs = [
 {
   "id": "tab-num-project-rubric-summary",
   "level": "2",
-  "url": "root-1-2-9-2.html#tab-num-project-rubric-summary",
+  "url": "root-1-2-10-2.html#tab-num-project-rubric-summary",
   "type": "Table",
-  "number": "251",
+  "number": "262",
   "title": "Project Point Summary",
   "body": " Project Point Summary      Criterion Points   Data Set Selection and Documentation 2  Data Set Summary and Research Questions 4  Graphical Analysis 5  Statistical Methods and Computations 5  Results and Interpretation 5  Conclusion 5  Organization and Presentation 4  Total 30   "
 },

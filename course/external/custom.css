@@ -870,3 +870,142 @@ a.mathjax-link {
 #av-tukey-raw {
   padding-bottom: 3.5in;
 }
+
+#dtv-def-scatter {
+  padding-bottom: 1in;
+}
+
+#dtv-def-cor {
+  padding-bottom: 1in;
+}
+
+#dtv-def-best-line {
+  padding-bottom: 1in;
+}
+
+/* Part (a): Scatterplot */
+#dtv-ex-trees ol > li:nth-child(1) {
+    padding-bottom: 1.5in;
+}
+
+/* Part (b): Correlation coefficient */
+#dtv-ex-trees ol > li:nth-child(2) {
+    padding-bottom: 0.5in;
+}
+
+/* Part (c): Line of best fit */
+#dtv-ex-trees ol > li:nth-child(3) {
+    padding-bottom: 0.5in;
+}
+
+/* Trees */
+
+/* Part (a): Scatterplot */
+#dtv-ex-trees ol > li:nth-child(1) {
+    padding-bottom: 1.5in;
+}
+
+/* Part (b): Correlation coefficient */
+#dtv-ex-trees ol > li:nth-child(2) {
+    padding-bottom: 0.5in;
+}
+
+/* Part (c): Line of best fit */
+#dtv-ex-trees ol > li:nth-child(3) {
+    padding-bottom: 0.5in;
+}
+
+
+/* Transportation */
+
+/* Part (a): Scatterplot */
+#dtv-ex-transportation ol > li:nth-child(1) {
+    padding-bottom: 2.5in;
+}
+
+/* Part (b): Correlation coefficient */
+#dtv-ex-transportation ol > li:nth-child(2) {
+    padding-bottom: 0.5in;
+}
+
+/* Part (c): Line of best fit */
+#dtv-ex-transportation ol > li:nth-child(3) {
+    padding-bottom: 0.5in;
+}
+
+
+/* Air Quality */
+
+/* Part (a): Scatterplot */
+#dtv-ex-airquality ol > li:nth-child(1) {
+    padding-bottom: 3in;
+}
+
+/* Part (b): Correlation coefficient */
+#dtv-ex-airquality ol > li:nth-child(2) {
+    padding-bottom: 1in;
+}
+
+/* Part (c): Line of best fit */
+#dtv-ex-airquality ol > li:nth-child(3) {
+    padding-bottom: 1in;
+}
+
+
+/* Botany */
+
+/* Part (a): Scatterplot */
+#dtv-ex-botany ol > li:nth-child(1) {
+    padding-bottom: 2.8in;
+}
+
+/* Part (b): Correlation coefficient */
+#dtv-ex-botany ol > li:nth-child(2) {
+    padding-bottom: 0.5in;
+}
+
+/* Part (c): Line of best fit */
+#dtv-ex-botany ol > li:nth-child(3) {
+    padding-bottom: 0.5in;
+}
+
+
+/* Criminology */
+
+/* Part (a): Scatterplot */
+#dtv-ex-criminology ol > li:nth-child(1) {
+    padding-bottom: 3in;
+}
+
+/* Part (b): Correlation coefficient */
+#dtv-ex-criminology ol > li:nth-child(2) {
+    padding-bottom: 1in;
+}
+
+/* Part (c): Line of best fit */
+#dtv-ex-criminology ol > li:nth-child(3) {
+    padding-bottom: 1in;
+}
+
+
+/* Chemistry */
+
+/* Part (a): Scatterplot */
+#dtv-ex-chemistry ol > li:nth-child(1) {
+    padding-bottom: 3.2in;
+}
+
+/* Part (b): Correlation coefficient */
+#dtv-ex-chemistry ol > li:nth-child(2) {
+    padding-bottom: 1in;
+}
+
+/* Part (c): Line of best fit */
+#dtv-ex-chemistry ol > li:nth-child(3) {
+    padding-bottom: 1in;
+}
+
+
+#dtv-note-cor {
+  padding-bottom: 8in;
+}
