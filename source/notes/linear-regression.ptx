@@ -1,0 +1,273 @@
+<?xml version='1.0' encoding='UTF-8'?>
+
+<section>
+    <title>Linear Regression</title>
+        
+    <assemblage>
+        <title>Conditions Needed for Linear Regression</title>
+        <p>
+            The following conditions should be true in a scatter plot for a line to be considede a reasonable approximation to the relationship in the plot
+        </p>
+        <p>
+            <ul>
+                <li>
+                    <p>
+                        there should be no non-linear patterns in the plot (e.g. exponential, square root, s-curve, etc.)
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        the variability in the <m>y</m>-variable should be approximately uniform for each <m>x</m>-variable
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        the observations should be independent of each other
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        residuals should be approximatly normally distributed (we will overlook this condition in the class)
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </assemblage>
+
+    <identity>
+        <statement>
+            <p>
+                <em>Hypotheses</em>
+            </p>
+            <p>
+                <m>H_0: \rho = 0 \qquad H_a: \rho \lbrace \lt, \quad \gt, \quad \neq \rbrace 0</m>
+            </p>
+            <p>
+                <em>Test Statstic</em>
+            </p>
+            <p>
+                <md>t = \dfrac{r - \rho}{\sqrt{\dfrac{1-r^2}{n-2}}}, \qquad \text{where} \quad df = n-2</md>
+            </p>
+        </statement>
+    </identity>
+
+    <program language = "r">
+        cor.test(x, y,)
+    </program>
+
+    <definition xml:id="lr-def-R-2">
+        <title><m>R^2</m></title>
+        <statement>
+            <p>
+                
+            </p>
+        </statement>
+    </definition>
+
+    <definition xml:id="lr-def-inter">
+        <title>Interpolation</title>
+        <statement>
+            <p>
+                
+            </p>
+        </statement>
+    </definition>
+
+    <definition xml:id="lr-def-extra">
+        <title>Extrapolation</title>
+        <statement>
+            <p>
+                
+            </p>
+        </statement>
+    </definition>
+
+    <example xml:id="lr-ex-beaver">
+        <title>Beaver Body Temperature</title>
+        <statement>
+            <p>
+                The <c>beaver2</c> dataset records one beaver's body temperature
+                at 10-minute intervals. Use <c>?beaver2</c> to read how the
+                measurements were collected. Use <c>View(beaver2)</c> to see
+                the dataset.
+            </p>
+            <p>
+                Is linear regression suitable for predicting body temperature
+                from the time elapsed since the first reading?
+            </p>
+        </statement>
+    </example>
+
+    <example xml:id="lr-ex-loblolly">
+        <title>Loblolly Pine Heights</title>
+        <statement>
+            <p>
+                Use <c>?Loblolly</c> to read about the pine height measurements
+                and the seed source identifier, <c>Seed</c>. Use <c>pines15 = subset(Loblolly, age == 15)</c> to save the measurements taken at age 15. Use
+                <c>pines25 = subset(Loblolly, age == 25)</c> to save the measurements taken at age 25. Use <c>View(pines15)</c> and <c>View(pines25)</c> to open the two subsets.
+            </p>
+            <p>
+                Is linear regression suitable for predicting height at age 25
+                from height at age 15?
+            </p>
+        </statement>
+    </example>
+
+    <example xml:id="lr-ex-chicks">
+        <title>Growth of Newborn Chicks</title>
+        <statement>
+            <p>
+                Use <c>?ChickWeight</c> to read how the chicks were weighed
+                from birth. Use <c>chicks = subset(ChickWeight, Diet == "1")</c>
+                to save the measurements for chicks on diet 1. Use
+                <c>View(chicks)</c> to see the dataset.
+            </p>
+            <p>
+                For chicks on diet 1, is linear regression suitable for
+                predicting body weight from age?
+            </p>
+        </statement>
+    </example>
+
+    <example xml:id="lr-ex-enzyme">
+        <title>Enzyme Reaction Rate</title>
+        <statement>
+            <p>
+                Use <c>?Puromycin</c> to read about the enzyme experiment.
+                Use <c>enzyme = subset(Puromycin, state == "treated")</c>
+                to save the observations from the treated group. Use
+                <c>View(enzyme)</c> to see the dataset.
+            </p>
+            <p>
+                For the treated group, is linear regression suitable for
+                predicting reaction rate from substrate concentration?
+            </p>
+        </statement>
+    </example>
+
+    <example xml:id="lr-ex-virginica">
+        <title>Virginica Irises</title>
+        <statement>
+            <p>
+                Use <c>?iris</c> to read about the flower measurements.
+                Use <c>flowers = subset(iris, Species == "virginica")</c>
+                to select the virginica irises. Use <c>View(flowers)</c> to view
+                the dataset.
+            </p>
+            <p>
+                <ol marker="(a)">
+                    <li><p>
+                        At the 1% significance level, test whether petal length
+                        and sepal length are linearly correlated in virginica
+                    </p></li>
+                    <li><p>
+                        Find the least-squares line for predicting sepal length
+                        from petal length. Define <m>x</m> and <m>\hat{y}</m>.
+                    </p></li>
+                    <li><p>
+                        Interpret the slope in context, including units.
+                    </p></li>
+                    <li><p>
+                        Interpret the <m>y</m>-intercept in context. Is that
+                        interpretation meaningful here? Explain.
+                    </p></li>
+                    <li><p>
+                        Find <m>R^2</m> and interpret it as a percentage in context.
+                    </p></li>
+                    <li><p>
+                        Predict the sepal length of a virginica iris for petal
+                        lengths of 4.9 cm, 6.2 cm, and 8.2 cm.
+                    </p></li>
+                </ol>
+            </p>
+        </statement>
+    </example>
+
+    <example xml:id="lr-ex-survey">
+        <title>Employee Survey</title>
+        <statement>
+            <p>
+                Use <c>?attitude</c> to read about the employee survey.
+                Use <c>View(attitude)</c> to view the responses for the
+                30 departments. For each department, <c>advance</c> gives the
+                percentage of favorable responses about advancement, and
+                <c>rating</c> gives the percentage of favorable responses on
+                the overall rating.
+            </p>
+            <p>
+                <ol marker="(a)">
+                    <li><p>
+                        At the 10% significance level, test whether the advancement
+                        and overall rating percentages are linearly correlated
+                        across departments. State the hypotheses, report the
+                        <m>p</m>-value, and give your conclusion in context.
+                    </p></li>
+                    <li><p>
+                        Find the least-squares line for predicting the overall
+                        rating percentage from the advancement percentage.
+                        Define <m>x</m> and <m>\hat{y}</m>.
+                    </p></li>
+                    <li><p>
+                        Interpret the slope in context, including units.
+                    </p></li>
+                    <li><p>
+                        Interpret the <m>y</m>-intercept in context. Is that
+                        interpretation meaningful here? Explain.
+                    </p></li>
+                    <li><p>
+                        Find <m>R^2</m> and interpret it as a percentage in context.
+                    </p></li>
+                    <li><p>
+                        Predict the overall rating percentage for departments
+                        with advancement percentages of 40%, 80%, and 55%.
+                        Classify each prediction as interpolation or extrapolation.
+                    </p></li>
+                </ol>
+            </p>
+        </statement>
+    </example>
+
+    <example xml:id="lr-ex-cars">
+        <title>Automatic-Transmission Cars</title>
+        <statement>
+            <p>
+                Use <c>?mtcars</c> to read about the road-test measurements.
+                Use <c>autos &lt;- subset(mtcars, am == 0)</c> to select the cars
+                with automatic transmissions. Use <c>View(autos)</c> to view
+                their weights (<c>wt</c>), recorded in thousands of pounds, and
+                fuel economies (<c>mpg</c>), recorded in miles per US gallon.
+            </p>
+            <p>
+                <ol marker="(a)">
+                    <li><p>
+                        At the 5% significance level, test whether weight and
+                        fuel economy are negatively correlated among
+                        automatic-transmission cars. State the hypotheses,
+                        report the <m>p</m>-value, and give your conclusion
+                        in context.
+                    </p></li>
+                    <li><p>
+                        Find the least-squares line for predicting fuel economy
+                        from weight in thousands of pounds. Define <m>x</m>
+                        and <m>\hat{y}</m>.
+                    </p></li>
+                    <li><p>
+                        Interpret the slope in context, including units.
+                    </p></li>
+                    <li><p>
+                        Interpret the <m>y</m>-intercept in context. Is that
+                        interpretation meaningful here? Explain.
+                    </p></li>
+                    <li><p>
+                        Find <m>R^2</m> and interpret it as a percentage in context.
+                    </p></li>
+                    <li><p>
+                        Predict the fuel economy of an automatic-transmission car
+                        at weights of 5,800 lb, 3,200 lb, and 4,000 lb. Classify
+                        each prediction as interpolation or extrapolation.
+                    </p></li>
+                </ol>
+            </p>
+        </statement>
+    </example>
+</section>

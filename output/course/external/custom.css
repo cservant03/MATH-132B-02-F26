@@ -1005,7 +1005,100 @@ a.mathjax-link {
     padding-bottom: 1in;
 }
 
-
 #dtv-note-cor {
   padding-bottom: 8in;
+}
+
+#lr-def-R-2 {
+  padding-bottom: 0.7in;
+}
+
+#lr-def-inter {
+  padding-bottom: 0.7in;
+}
+
+#lr-def-extra {
+  padding-bottom: 0.7in;
+}
+
+#lr-ex-beaver {
+  padding-bottom: 2.5in;
+}
+
+#lr-ex-loblolly {
+  padding-bottom: 2.4in;
+}
+
+#lr-ex-chicks {
+  padding-bottom: 2.4in;
+}
+
+#lr-ex-enzyme {
+  padding-bottom: 2.5in;
+}
+
+/* (a) */
+#lr-ex-virginica ol > li:nth-child(1) {
+    padding-bottom: 2.7in;
+}
+
+/* (b) */
+#lr-ex-virginica ol > li:nth-child(2) {
+    padding-bottom: 1.2in;
+}
+
+/* (c), (d), and (e) */
+#lr-ex-virginica ol > li:nth-child(3),
+#lr-ex-virginica ol > li:nth-child(4),
+#lr-ex-virginica ol > li:nth-child(5) {
+    padding-bottom: 1.2in;
+}
+
+/* (f) */
+#lr-ex-virginica ol > li:nth-child(6) {
+    padding-bottom: 2in;
+}
+
+/* (a) */
+#lr-ex-survey ol > li:nth-child(1) {
+    padding-bottom: 4in;
+}
+
+/* (b) */
+#lr-ex-survey ol > li:nth-child(2) {
+    padding-bottom: 1.6in;
+}
+
+/* (c), (d), and (e) */
+#lr-ex-survey ol > li:nth-child(3),
+#lr-ex-survey ol > li:nth-child(4),
+#lr-ex-survey ol > li:nth-child(5) {
+    padding-bottom: 1.4in;
+}
+
+/* (f) */
+#lr-ex-survey ol > li:nth-child(6) {
+    padding-bottom: 2.5in;
+}
+
+/* (a) */
+#lr-ex-cars ol > li:nth-child(1) {
+    padding-bottom: 4in;
+}
+
+/* (b) */
+#lr-ex-cars ol > li:nth-child(2) {
+    padding-bottom: 1.6in;
+}
+
+/* (c), (d), and (e) */
+#lr-ex-cars ol > li:nth-child(3),
+#lr-ex-cars ol > li:nth-child(4),
+#lr-ex-cars ol > li:nth-child(5) {
+    padding-bottom: 1.4in;
+}
+
+/* (f) */
+#lr-ex-cars ol > li:nth-child(6) {
+    padding-bottom: 2.5in;
 }

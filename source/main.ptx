@@ -54,6 +54,7 @@
       <title>Linear Regression</title>
       
       <xi:include href="./notes/describing-two-variables.ptx"/>
+      <xi:include href="./notes/linear-regression.ptx"/>
     </chapter>
 
     <chapter>
