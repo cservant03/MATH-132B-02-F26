@@ -2575,6 +2575,114 @@ var ptx_lunr_docs = [
   "body": " Chemistry   For the following questions, we will be using the pressure dataset in R. Use the View() function to view the pressure dataset. Identify the number of variables and determine what each variable represents. You may use ?pressure to learn more about the dataset.     Create a scatter plot that would be used to predict the vapor pressure of mercury based on its temperature. Either sketch what you see in R or export the image to include in these notes later.    Calculate the correlation coefficient between vapor pressure and temperature.    Calculate the line of best fit to use temperature to predict vapor pressure. Add the regression line to your scatter plot.      "
 },
 {
+  "id": "root-1-2-8-3",
+  "level": "1",
+  "url": "root-1-2-8-3.html",
+  "type": "Section",
+  "number": "",
+  "title": "Linear Regression",
+  "body": " Linear Regression   Conditions Needed for Linear Regression  The following conditions should be true in a scatter plot for a line to be considede a reasonable approximation to the relationship in the plot     there should be no non-linear patterns in the plot (e.g. exponential, square root, s-curve, etc.)    the variability in the -variable should be approximately uniform for each -variable    the observations should be independent of each other    residuals should be approximatly normally distributed (we will overlook this condition in the class)         Hypotheses       Test Statstic        cor.test(x, y,)          Interpolation        Extrapolation        Beaver Body Temperature   The beaver2 dataset records one beaver's body temperature at 10-minute intervals. Use ?beaver2 to read how the measurements were collected. Use View(beaver2) to see the dataset.  Is linear regression suitable for predicting body temperature from the time elapsed since the first reading?     Loblolly Pine Heights   Use ?Loblolly to read about the pine height measurements and the seed source identifier, Seed . Use pines15 = subset(Loblolly, age == 15) to save the measurements taken at age 15. Use pines25 = subset(Loblolly, age == 25) to save the measurements taken at age 25. Use View(pines15) and View(pines25) to open the two subsets.  Is linear regression suitable for predicting height at age 25 from height at age 15?     Growth of Newborn Chicks   Use ?ChickWeight to read how the chicks were weighed from birth. Use chicks = subset(ChickWeight, Diet == \"1\") to save the measurements for chicks on diet 1. Use View(chicks) to see the dataset.  For chicks on diet 1, is linear regression suitable for predicting body weight from age?     Enzyme Reaction Rate   Use ?Puromycin to read about the enzyme experiment. Use enzyme = subset(Puromycin, state == \"treated\") to save the observations from the treated group. Use View(enzyme) to see the dataset.  For the treated group, is linear regression suitable for predicting reaction rate from substrate concentration?     Virginica Irises   Use ?iris to read about the flower measurements. Use flowers = subset(iris, Species == \"virginica\") to select the virginica irises. Use View(flowers) to view the dataset.    At the 1% significance level, test whether petal length and sepal length are linearly correlated in virginica  Find the least-squares line for predicting sepal length from petal length. Define and .  Interpret the slope in context, including units.  Interpret the -intercept in context. Is that interpretation meaningful here? Explain.  Find and interpret it as a percentage in context.  Predict the sepal length of a virginica iris for petal lengths of 4.9 cm, 6.2 cm, and 8.2 cm.       Employee Survey   Use ?attitude to read about the employee survey. Use View(attitude) to view the responses for the 30 departments. For each department, advance gives the percentage of favorable responses about advancement, and rating gives the percentage of favorable responses on the overall rating.    At the 10% significance level, test whether the advancement and overall rating percentages are linearly correlated across departments. State the hypotheses, report the -value, and give your conclusion in context.  Find the least-squares line for predicting the overall rating percentage from the advancement percentage. Define and .  Interpret the slope in context, including units.  Interpret the -intercept in context. Is that interpretation meaningful here? Explain.  Find and interpret it as a percentage in context.  Predict the overall rating percentage for departments with advancement percentages of 40%, 80%, and 55%. Classify each prediction as interpolation or extrapolation.       Automatic-Transmission Cars   Use ?mtcars to read about the road-test measurements. Use autos <- subset(mtcars, am == 0) to select the cars with automatic transmissions. Use View(autos) to view their weights ( wt ), recorded in thousands of pounds, and fuel economies ( mpg ), recorded in miles per US gallon.    At the 5% significance level, test whether weight and fuel economy are negatively correlated among automatic-transmission cars. State the hypotheses, report the -value, and give your conclusion in context.  Find the least-squares line for predicting fuel economy from weight in thousands of pounds. Define and .  Interpret the slope in context, including units.  Interpret the -intercept in context. Is that interpretation meaningful here? Explain.  Find and interpret it as a percentage in context.  Predict the fuel economy of an automatic-transmission car at weights of 5,800 lb, 3,200 lb, and 4,000 lb. Classify each prediction as interpolation or extrapolation.      "
+},
+{
+  "id": "root-1-2-8-3-3",
+  "level": "2",
+  "url": "root-1-2-8-3.html#root-1-2-8-3-3",
+  "type": "Formula",
+  "number": "262",
+  "title": "",
+  "body": "   Hypotheses       Test Statstic       "
+},
+{
+  "id": "lr-def-R-2",
+  "level": "2",
+  "url": "root-1-2-8-3.html#lr-def-R-2",
+  "type": "Definition",
+  "number": "263",
+  "title": "<span class=\"process-math\">\\(R^2\\)<\/span>.",
+  "body": "      "
+},
+{
+  "id": "lr-def-inter",
+  "level": "2",
+  "url": "root-1-2-8-3.html#lr-def-inter",
+  "type": "Definition",
+  "number": "264",
+  "title": "Interpolation.",
+  "body": " Interpolation      "
+},
+{
+  "id": "lr-def-extra",
+  "level": "2",
+  "url": "root-1-2-8-3.html#lr-def-extra",
+  "type": "Definition",
+  "number": "265",
+  "title": "Extrapolation.",
+  "body": " Extrapolation      "
+},
+{
+  "id": "lr-ex-beaver",
+  "level": "2",
+  "url": "root-1-2-8-3.html#lr-ex-beaver",
+  "type": "Example",
+  "number": "266",
+  "title": "Beaver Body Temperature.",
+  "body": " Beaver Body Temperature   The beaver2 dataset records one beaver's body temperature at 10-minute intervals. Use ?beaver2 to read how the measurements were collected. Use View(beaver2) to see the dataset.  Is linear regression suitable for predicting body temperature from the time elapsed since the first reading?   "
+},
+{
+  "id": "lr-ex-loblolly",
+  "level": "2",
+  "url": "root-1-2-8-3.html#lr-ex-loblolly",
+  "type": "Example",
+  "number": "267",
+  "title": "Loblolly Pine Heights.",
+  "body": " Loblolly Pine Heights   Use ?Loblolly to read about the pine height measurements and the seed source identifier, Seed . Use pines15 = subset(Loblolly, age == 15) to save the measurements taken at age 15. Use pines25 = subset(Loblolly, age == 25) to save the measurements taken at age 25. Use View(pines15) and View(pines25) to open the two subsets.  Is linear regression suitable for predicting height at age 25 from height at age 15?   "
+},
+{
+  "id": "lr-ex-chicks",
+  "level": "2",
+  "url": "root-1-2-8-3.html#lr-ex-chicks",
+  "type": "Example",
+  "number": "268",
+  "title": "Growth of Newborn Chicks.",
+  "body": " Growth of Newborn Chicks   Use ?ChickWeight to read how the chicks were weighed from birth. Use chicks = subset(ChickWeight, Diet == \"1\") to save the measurements for chicks on diet 1. Use View(chicks) to see the dataset.  For chicks on diet 1, is linear regression suitable for predicting body weight from age?   "
+},
+{
+  "id": "lr-ex-enzyme",
+  "level": "2",
+  "url": "root-1-2-8-3.html#lr-ex-enzyme",
+  "type": "Example",
+  "number": "269",
+  "title": "Enzyme Reaction Rate.",
+  "body": " Enzyme Reaction Rate   Use ?Puromycin to read about the enzyme experiment. Use enzyme = subset(Puromycin, state == \"treated\") to save the observations from the treated group. Use View(enzyme) to see the dataset.  For the treated group, is linear regression suitable for predicting reaction rate from substrate concentration?   "
+},
+{
+  "id": "lr-ex-virginica",
+  "level": "2",
+  "url": "root-1-2-8-3.html#lr-ex-virginica",
+  "type": "Example",
+  "number": "270",
+  "title": "Virginica Irises.",
+  "body": " Virginica Irises   Use ?iris to read about the flower measurements. Use flowers = subset(iris, Species == \"virginica\") to select the virginica irises. Use View(flowers) to view the dataset.    At the 1% significance level, test whether petal length and sepal length are linearly correlated in virginica  Find the least-squares line for predicting sepal length from petal length. Define and .  Interpret the slope in context, including units.  Interpret the -intercept in context. Is that interpretation meaningful here? Explain.  Find and interpret it as a percentage in context.  Predict the sepal length of a virginica iris for petal lengths of 4.9 cm, 6.2 cm, and 8.2 cm.     "
+},
+{
+  "id": "lr-ex-survey",
+  "level": "2",
+  "url": "root-1-2-8-3.html#lr-ex-survey",
+  "type": "Example",
+  "number": "271",
+  "title": "Employee Survey.",
+  "body": " Employee Survey   Use ?attitude to read about the employee survey. Use View(attitude) to view the responses for the 30 departments. For each department, advance gives the percentage of favorable responses about advancement, and rating gives the percentage of favorable responses on the overall rating.    At the 10% significance level, test whether the advancement and overall rating percentages are linearly correlated across departments. State the hypotheses, report the -value, and give your conclusion in context.  Find the least-squares line for predicting the overall rating percentage from the advancement percentage. Define and .  Interpret the slope in context, including units.  Interpret the -intercept in context. Is that interpretation meaningful here? Explain.  Find and interpret it as a percentage in context.  Predict the overall rating percentage for departments with advancement percentages of 40%, 80%, and 55%. Classify each prediction as interpolation or extrapolation.     "
+},
+{
+  "id": "lr-ex-cars",
+  "level": "2",
+  "url": "root-1-2-8-3.html#lr-ex-cars",
+  "type": "Example",
+  "number": "272",
+  "title": "Automatic-Transmission Cars.",
+  "body": " Automatic-Transmission Cars   Use ?mtcars to read about the road-test measurements. Use autos <- subset(mtcars, am == 0) to select the cars with automatic transmissions. Use View(autos) to view their weights ( wt ), recorded in thousands of pounds, and fuel economies ( mpg ), recorded in miles per US gallon.    At the 5% significance level, test whether weight and fuel economy are negatively correlated among automatic-transmission cars. State the hypotheses, report the -value, and give your conclusion in context.  Find the least-squares line for predicting fuel economy from weight in thousands of pounds. Define and .  Interpret the slope in context, including units.  Interpret the -intercept in context. Is that interpretation meaningful here? Explain.  Find and interpret it as a percentage in context.  Predict the fuel economy of an automatic-transmission car at weights of 5,800 lb, 3,200 lb, and 4,000 lb. Classify each prediction as interpolation or extrapolation.     "
+},
+{
   "id": "subsec-cat-project-rubric",
   "level": "1",
   "url": "subsec-cat-project-rubric.html",
@@ -2651,7 +2759,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "root-1-2-10-2.html#tab-num-project-rubric-summary",
   "type": "Table",
-  "number": "262",
+  "number": "273",
   "title": "Project Point Summary",
   "body": " Project Point Summary      Criterion Points   Data Set Selection and Documentation 2  Data Set Summary and Research Questions 4  Graphical Analysis 5  Statistical Methods and Computations 5  Results and Interpretation 5  Conclusion 5  Organization and Presentation 4  Total 30   "
 },
